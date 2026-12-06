@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ThreadCo - online clothing store for men, women and kids fashion.">
+  <meta name="author" content="Bhalchandra Shinde, Rudra Yenogle">
+  <title>ThreadCo | Wear Your Story</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+    .hero {
+      background: linear-gradient(135deg, #1b1b2f 0%, #3a3a6a 100%);
+      color: #fff;
+      padding: 110px 0 90px;
+    }
+    .hero h1 { font-size: 3.2rem; font-weight: 800; }
+    .hero .highlight { color: #ffc857; }
+
+    .category-card {
+      border: none;
+      border-radius: 16px;
+      transition: transform .25s ease, box-shadow .25s ease;
+      cursor: pointer;
+    }
+    .category-card:hover { transform: translateY(-6px); box-shadow: 0 12px 24px rgba(0,0,0,.15); }
+
+    .offer-banner { background: #ffc857; color: #1b1b2f; padding: 14px 0; font-weight: 600; }
+  </style>
+</head>
+
+<body>
+
+  <div class="offer-banner text-center">
+
+    <span style="letter-spacing:1px;">🔥 FLAT 20% OFF on your first order — use code <strong>THREAD20</strong></span>
+  </div>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand brand-logo" href="index.html">Thread<span>Co</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="#products">Shop</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">Why Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item"><a class="btn btn-outline-light btn-sm ms-lg-2" href="login.html" id="loginNavLink">Login</a></li>
+            <li class="nav-item">
+              <button class="btn btn-warning btn-sm position-relative ms-lg-1" type="button"
+                      data-bs-toggle="offcanvas" data-bs-target="#cartPanel" aria-controls="cartPanel">
+                🛒 Cart
+                <span id="cartCount" class="badge rounded-pill bg-danger position-absolute top-0 start-100 translate-middle">0</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <p class="text-uppercase mb-2" style="letter-spacing:3px; color:#ffc857;">New Season Collection</p>
+            <h1>Wear Your <span class="highlight">Story</span> With ThreadCo</h1>
+            <p class="lead mt-3 mb-4">Trendy, comfortable and affordable clothing for men, women and kids — delivered to your door.</p>
+            <a href="#products" class="btn btn-warning btn-lg me-2">Shop Now</a>
+            <a href="#features" class="btn btn-outline-light btn-lg">Learn More</a>
+          </div>
+          <div class="col-lg-5 d-none d-lg-block">
+            <div class="row g-2 hero-gallery">
+              <div class="col-7">
+                <img src="images/products/21-zara-floral-summer-midi-dress.jpg" alt="Women's fashion" class="hero-img hero-img-tall">
+              </div>
+              <div class="col-5 d-flex flex-column gap-2">
+                <img src="images/products/03-zara-faux-leather-biker-jacket.jpg" alt="Men's jacket" class="hero-img hero-img-short">
+                <img src="images/products/46-nike-kids-club-fleece-hoodie.jpg" alt="Kids collection" class="hero-img hero-img-short">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="py-5">
+      <div class="container">
+        <h2 class="section-title text-center">Shop by Category</h2>
+        <div class="row g-4 mt-2">
+          <div class="col-md-4">
+            <div class="card category-card overflow-hidden" data-filter="men">
+              <img src="images/products/11-allen-solly-single-breasted-blazer.jpg" alt="Men's clothing" class="category-photo">
+              <div class="category-label">
+                <h5 class="mb-0">Men</h5>
+                <small>Shirts, Denim, Jackets &amp; Ethnic</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card category-card overflow-hidden" data-filter="women">
+              <img src="images/products/21-zara-floral-summer-midi-dress.jpg" alt="Women's clothing" class="category-photo">
+              <div class="category-label">
+                <h5 class="mb-0">Women</h5>
+                <small>Dresses, Kurtis, Sarees &amp; Activewear</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card category-card overflow-hidden" data-filter="kids">
+              <img src="images/products/46-nike-kids-club-fleece-hoodie.jpg" alt="Kids' clothing" class="category-photo">
+              <div class="category-label">
+                <h5 class="mb-0">Kids</h5>
+                <small>Tees, Frocks, Hoodies &amp; Festive</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="section-title text-center">Featured Products</h2>
+
+        <div class="text-center my-4" id="filterBar">
+          <button class="btn btn-dark btn-sm filter-btn active" data-filter="all">All</button>
+          <button class="btn btn-outline-dark btn-sm filter-btn" data-filter="men">Men</button>
+          <button class="btn btn-outline-dark btn-sm filter-btn" data-filter="women">Women</button>
+          <button class="btn btn-outline-dark btn-sm filter-btn" data-filter="kids">Kids</button>
+        </div>
+
+        <div class="row g-4">
+          <!-- Filters -->
+          <aside class="col-lg-3">
+            <button class="btn btn-outline-dark w-100 d-lg-none mb-3" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#filterPanel" aria-expanded="false" aria-controls="filterPanel">Filters</button>
+            <div class="collapse d-lg-block" id="filterPanel">
+              <div class="filter-panel">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h6 class="mb-0 fw-bold">Filters</h6>
+                  <button type="button" class="btn btn-link btn-sm p-0" id="clearFilters">Clear all</button>
+                </div>
+
+                <div class="filter-group">
+                  <div class="filter-title">Price range (₹)</div>
+                  <div class="d-flex align-items-center gap-2">
+                    <input type="number" class="form-control form-control-sm" id="priceMin" min="0" step="50" placeholder="Min" aria-label="Minimum price">
+                    <span>–</span>
+                    <input type="number" class="form-control form-control-sm" id="priceMax" min="0" step="50" placeholder="Max" aria-label="Maximum price">
+                  </div>
+                  <div class="d-flex flex-wrap gap-1 mt-2" id="priceChips">
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-min="0" data-max="500">Under ₹500</button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-min="500" data-max="1000">₹500–1,000</button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-min="1000" data-max="2000">₹1,000–2,000</button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-min="2000" data-max="">₹2,000+</button>
+                  </div>
+                </div>
+
+                <div class="filter-group">
+                  <div class="filter-title">Type of cloth</div>
+                  <div id="fabricFilters"></div>
+                </div>
+
+                <div class="filter-group">
+                  <div class="filter-title">Brand</div>
+                  <div id="brandFilters"></div>
+                </div>
+
+                <div class="filter-group mb-0">
+                  <div class="filter-title">Clothing type</div>
+                  <div id="typeFilters"></div>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Products -->
+          <div class="col-lg-9">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+              <div class="text-muted" id="resultCount" aria-live="polite"></div>
+              <div class="d-flex align-items-center gap-2">
+                <label for="sortSelect" class="form-label mb-0 small">Sort by</label>
+                <select id="sortSelect" class="form-select form-select-sm w-auto">
+                  <option value="featured">Featured</option>
+                  <option value="low">Price: Low to High</option>
+                  <option value="high">Price: High to Low</option>
+                  <option value="name">Name: A to Z</option>
+                </select>
+              </div>
+            </div>
+            <div class="row g-4" id="productGrid">
+              <p class="text-center text-muted">Loading products...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="py-5">
+      <div class="container">
+        <h2 class="section-title text-center">Why Shop With ThreadCo?</h2>
+        <div class="row g-4 mt-2 text-center">
+          <div class="col-md-3"><div class="feature-box"><div class="feature-icon">🚚</div><h5>Free Delivery</h5><p>Free shipping on orders above ₹999.</p></div></div>
+          <div class="col-md-3"><div class="feature-box"><div class="feature-icon">🔄</div><h5>Easy Returns</h5><p>7-day hassle-free return policy.</p></div></div>
+          <div class="col-md-3"><div class="feature-box"><div class="feature-icon">🔒</div><h5>Secure Login</h5><p>Passwords are hashed and protected.</p></div></div>
+          <div class="col-md-3"><div class="feature-box"><div class="feature-icon">💬</div><h5>24/7 Support</h5><p>Reach us anytime through the contact form.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-dark text-white">
+      <div class="container text-center">
+        <h3>Join the ThreadCo Club</h3>
+        <p>Get early access to sales and new arrivals.</p>
+        <form id="newsletterForm" class="row g-2 justify-content-center needs-validation" novalidate>
+          <div class="col-md-5">
+            <input type="email" class="form-control" id="newsletterEmail" placeholder="Your email address" required>
+            <div class="invalid-feedback text-start">Please enter a valid email address.</div>
+          </div>
+          <div class="col-auto"><button type="submit" class="btn btn-warning">Subscribe</button></div>
+        </form>
+        <div id="newsletterMsg" class="mt-2"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-5">
+      <div class="container">
+        <h2 class="section-title text-center">Contact Us</h2>
+        <div class="row justify-content-center mt-3">
+          <div class="col-lg-7">
+            <form id="contactForm" class="needs-validation" novalidate>
+              <div class="mb-3">
+                <label for="contactName" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="contactName" minlength="3" required>
+                <div class="invalid-feedback">Name must be at least 3 characters.</div>
+              </div>
+              <div class="mb-3">
+                <label for="contactEmail" class="form-label">Email</label>
+                <input type="email" class="form-control" id="contactEmail" required>
+                <div class="invalid-feedback">Enter a valid email address.</div>
+              </div>
+              <div class="mb-3">
+                <label for="contactMessage" class="form-label">Message</label>
+                <textarea class="form-control" id="contactMessage" rows="4" minlength="10" required></textarea>
+                <div class="invalid-feedback">Message must be at least 10 characters.</div>
+              </div>
+              <button type="submit" class="btn btn-dark w-100">Send Message</button>
+              <div id="contactMsg" class="mt-3"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartPanel" aria-labelledby="cartPanelLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="cartPanelLabel">Your Cart</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItems" class="flex-grow-1"></div>
+      <hr>
+      <div class="d-flex justify-content-between fw-bold fs-5"><span>Subtotal</span><span id="cartTotal">₹0</span></div>
+      <small class="text-muted">Delivery, discounts and payment are handled at checkout.</small>
+      <button class="btn btn-dark mt-3" id="checkoutBtn">Proceed to Checkout</button>
+      <button class="btn btn-outline-danger mt-2" id="clearCartBtn">Clear Cart</button>
+    </div>
+  </div>
+
+  <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutTitle" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="checkoutTitle">Checkout</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+
+          <div id="checkoutView">
+            <form id="checkoutForm" novalidate>
+              <div class="row g-4">
+                <div class="col-lg-7">
+
+                  <h6 class="checkout-heading">1. Delivery address</h6>
+                  <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                      <label class="form-label" for="coName">Full name</label>
+                      <input type="text" class="form-control" id="coName" minlength="3" autocomplete="name" required>
+                      <div class="invalid-feedback">Name must be at least 3 characters.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="coPhone">Mobile number</label>
+                      <div class="input-group has-validation">
+                        <span class="input-group-text">+91</span>
+                        <input type="tel" class="form-control" id="coPhone" maxlength="10" inputmode="numeric" autocomplete="tel-national" required>
+                        <div class="invalid-feedback">Enter a valid 10-digit mobile number.</div>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label" for="coEmail">Email</label>
+                      <input type="email" class="form-control" id="coEmail" autocomplete="email" required>
+                      <div class="invalid-feedback">Enter a valid email address.</div>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label" for="coLine1">House / Flat no., Building, Street</label>
+                      <input type="text" class="form-control" id="coLine1" minlength="5" autocomplete="address-line1" required>
+                      <div class="invalid-feedback">Enter your house/flat number and street.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="coLine2">Area / Locality <span class="text-muted">(optional)</span></label>
+                      <input type="text" class="form-control" id="coLine2" autocomplete="address-line2">
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="coLandmark">Landmark <span class="text-muted">(optional)</span></label>
+                      <input type="text" class="form-control" id="coLandmark">
+                    </div>
+                    <div class="col-md-4">
+                      <label class="form-label" for="coPincode">PIN code</label>
+                      <input type="text" class="form-control" id="coPincode" maxlength="6" inputmode="numeric" autocomplete="postal-code" required>
+                      <div class="invalid-feedback">Enter a valid 6-digit PIN code.</div>
+                    </div>
+                    <div class="col-md-4">
+                      <label class="form-label" for="coCity">City</label>
+                      <input type="text" class="form-control" id="coCity" autocomplete="address-level2" required>
+                      <div class="invalid-feedback">Enter your city.</div>
+                    </div>
+                    <div class="col-md-4">
+                      <label class="form-label" for="coState">State</label>
+                      <select class="form-select" id="coState" required><option value="">Select</option></select>
+                      <div class="invalid-feedback">Select your state.</div>
+                    </div>
+                    <div class="col-12">
+                      <div class="form-label mb-1">Address type</div>
+                      <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="addrType" id="addrHome" value="home" checked>
+                        <label class="form-check-label" for="addrHome">Home</label>
+                      </div>
+                      <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="addrType" id="addrWork" value="work">
+                        <label class="form-check-label" for="addrWork">Work</label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <h6 class="checkout-heading">2. Payment method</h6>
+                  <div class="pay-options" id="payOptions">
+                    <label class="pay-option"><input class="form-check-input" type="radio" name="payMethod" value="upi" checked> <span>UPI <small class="text-muted">(GPay, PhonePe, Paytm)</small></span></label>
+                    <div class="pay-panel" data-panel="upi">
+                      <input type="text" class="form-control" id="coUpi" placeholder="yourname@bank" autocomplete="off" aria-label="UPI ID">
+                      <div class="invalid-feedback">Enter a valid UPI ID, like name@bank.</div>
+                    </div>
+
+                    <label class="pay-option"><input class="form-check-input" type="radio" name="payMethod" value="card"> <span>Credit / Debit card</span></label>
+                    <div class="pay-panel d-none" data-panel="card">
+                      <div class="row g-2">
+                        <div class="col-12">
+                          <input type="text" class="form-control" id="coCardNumber" placeholder="Card number" inputmode="numeric" autocomplete="cc-number" maxlength="23" aria-label="Card number">
+                          <div class="invalid-feedback">Enter a valid card number.</div>
+                        </div>
+                        <div class="col-12">
+                          <input type="text" class="form-control" id="coCardName" placeholder="Name on card" autocomplete="cc-name" aria-label="Name on card">
+                          <div class="invalid-feedback">Enter the name on the card.</div>
+                        </div>
+                        <div class="col-6">
+                          <input type="text" class="form-control" id="coCardExp" placeholder="MM/YY" inputmode="numeric" autocomplete="cc-exp" maxlength="5" aria-label="Expiry date">
+                          <div class="invalid-feedback">Enter a valid, unexpired date.</div>
+                        </div>
+                        <div class="col-6">
+                          <input type="password" class="form-control" id="coCardCvv" placeholder="CVV" inputmode="numeric" autocomplete="cc-csc" maxlength="4" aria-label="CVV">
+                          <div class="invalid-feedback">Enter the 3 or 4 digit CVV.</div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <label class="pay-option"><input class="form-check-input" type="radio" name="payMethod" value="netbanking"> <span>Net banking</span></label>
+                    <div class="pay-panel d-none" data-panel="netbanking">
+                      <select class="form-select" id="coBank" aria-label="Select bank">
+                        <option value="">Select your bank</option>
+                        <option>State Bank of India</option><option>HDFC Bank</option><option>ICICI Bank</option>
+                        <option>Axis Bank</option><option>Kotak Mahindra Bank</option><option>Punjab National Bank</option>
+                        <option>Bank of Baroda</option><option>Canara Bank</option><option>Union Bank of India</option>
+                      </select>
+                      <div class="invalid-feedback">Select your bank.</div>
+                    </div>
+
+                    <label class="pay-option"><input class="form-check-input" type="radio" name="payMethod" value="cod"> <span>Cash on Delivery</span></label>
+                    <div class="pay-panel d-none" data-panel="cod">
+                      <small class="text-muted">Pay in cash or UPI to the delivery partner when your order arrives.</small>
+                    </div>
+                  </div>
+                  <p class="small text-muted mt-2 mb-0">This is a demo store: no real payment is taken, and your full card number and CVV are never sent to the server.</p>
+                </div>
+
+                <div class="col-lg-5">
+                  <div class="order-summary">
+                    <h6 class="checkout-heading">Order summary</h6>
+                    <div id="summaryItems"></div>
+                    <div class="input-group input-group-sm my-3">
+                      <input type="text" class="form-control" id="couponInput" placeholder="Coupon code" aria-label="Coupon code">
+                      <button class="btn btn-outline-dark" type="button" id="applyCoupon">Apply</button>
+                    </div>
+                    <div id="couponMsg" class="small mb-2"></div>
+                    <div class="sum-row"><span>Subtotal</span><span id="sumSubtotal"></span></div>
+                    <div class="sum-row text-success d-none" id="sumDiscountRow"><span>Discount (THREAD20)</span><span id="sumDiscount"></span></div>
+                    <div class="sum-row"><span>Delivery</span><span id="sumShipping"></span></div>
+                    <hr>
+                    <div class="sum-row fw-bold fs-5"><span>Total</span><span id="sumTotal"></span></div>
+                    <button type="submit" class="btn btn-warning w-100 mt-3" id="placeOrderBtn">Place Order</button>
+                    <div id="checkoutMsg" class="mt-3"></div>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div id="orderDone" class="text-center py-4 d-none">
+            <div style="font-size:4rem;">🎉</div>
+            <h4 class="mt-2">Order placed!</h4>
+            <p class="text-muted mb-1">Order ID: <strong id="doneId"></strong></p>
+            <p class="mb-1">Total: <strong id="doneTotal"></strong> &middot; <span id="donePay"></span></p>
+            <p class="mb-1">Estimated delivery: <strong id="doneEta"></strong></p>
+            <p class="mb-4"><span class="text-muted">Delivering to:</span> <span id="doneAddress"></span></p>
+            <button class="btn btn-dark" data-bs-dismiss="modal">Continue shopping</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h5 class="brand-logo">Thread<span>Co</span></h5>
+          <p class="mb-0">Clothing that fits your story.</p>
+        </div>
+        <div class="col-md-6 text-md-end mt-3 mt-md-0">
+          <p class="mb-1">Made by <strong>Bhalchandra Shinde</strong> &amp; <strong>Rudra Yenogle</strong></p>
+          <small>&copy; 2026 ThreadCo. All rights reserved.</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="main.js"></script>
+</body>
+</html>

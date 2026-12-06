@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Admin User",
+    "email": "admin@threadco.in",
+    "role": "admin",
+    "salt": "b29ebb33123a655e7533b37fb4b1d83d",
+    "hash": "11f2b4cd97575f669ce01da5d9b1d18d816afc81db3d1ab3528c535592a0c5eb3bf281667d8b2a8c2a45040a2ac7b5c1c40ea0875854129d6825db1f460c4f80"
+  },
+  {
+    "name": "Demo User",
+    "email": "user@threadco.in",
+    "role": "user",
+    "salt": "83e58a994986935dbff0f2b6dedd9c3e",
+    "hash": "5226b7af8658e6cfcfc50745182830f613170a990a597d73772d9d31525ff70a5992b4dcd8322eb94d8bb716318e635c33effddf3124fe6d501baffe5c03bab0"
+  }
+]

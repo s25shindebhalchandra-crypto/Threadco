@@ -1,0 +1,11 @@
+{
+  "name": "threadco",
+  "version": "1.0.0",
+  "description": "ThreadCo - clothing shopping website (HTML, CSS, JavaScript, Bootstrap, Node.js)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Bhalchandra Shinde, Rudra Yenogle",
+  "license": "ISC"
+}
